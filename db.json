@@ -1,0 +1,154 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Priyansh"
+    },
+    {
+      "id": "2",
+      "name": "Amit"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "38d4",
+      "type": "credit",
+      "amount": 10000,
+      "status": "success",
+      "date": "2026-01-12T15:33:10.504Z"
+    },
+    {
+      "id": "f59c",
+      "type": "debit",
+      "amount": 4000,
+      "status": "success",
+      "to": "priyansh",
+      "date": "2026-01-12T15:33:27.929Z"
+    },
+    {
+      "id": "3835",
+      "type": "fee",
+      "amount": 80,
+      "status": "success",
+      "date": "2026-01-12T15:33:27.959Z"
+    },
+    {
+      "id": "51ec",
+      "type": "credit",
+      "amount": 15500,
+      "status": "success",
+      "date": "2026-01-12T15:38:54.594Z"
+    },
+    {
+      "id": "b066",
+      "type": "credit",
+      "amount": 12000,
+      "status": "success",
+      "date": "2026-01-12T15:39:00.037Z"
+    },
+    {
+      "id": "e8b7",
+      "type": "debit",
+      "amount": 5000,
+      "status": "success",
+      "to": "vanya",
+      "date": "2026-01-12T15:39:16.750Z"
+    },
+    {
+      "id": "2202",
+      "type": "debit",
+      "amount": 2000,
+      "status": "success",
+      "to": "mummy",
+      "date": "2026-01-12T15:39:32.596Z"
+    },
+    {
+      "id": "8722",
+      "type": "fee",
+      "amount": 40,
+      "status": "success",
+      "date": "2026-01-12T15:39:32.651Z"
+    },
+    {
+      "id": "3afc",
+      "type": "debit",
+      "amount": 10000,
+      "status": "success",
+      "to": "vanya",
+      "date": "2026-01-12T15:40:30.032Z"
+    },
+    {
+      "id": "862a",
+      "type": "fee",
+      "amount": 200,
+      "status": "success",
+      "date": "2026-01-12T15:40:30.114Z"
+    },
+    {
+      "id": "46d7",
+      "type": "debit",
+      "amount": 10000,
+      "status": "success",
+      "to": "vanya",
+      "date": "2026-01-12T15:40:46.476Z"
+    },
+    {
+      "id": "ce22",
+      "type": "fee",
+      "amount": 200,
+      "status": "success",
+      "date": "2026-01-12T15:40:46.515Z"
+    },
+    {
+      "id": "1581",
+      "type": "credit",
+      "amount": 2000,
+      "status": "success",
+      "date": "2026-01-12T16:29:24.209Z"
+    },
+    {
+      "id": "a8bf",
+      "type": "credit",
+      "amount": 1100,
+      "status": "success",
+      "date": "2026-01-12T17:19:41.952Z"
+    },
+    {
+      "id": "b1e5",
+      "type": "debit",
+      "amount": 5100,
+      "status": "success",
+      "to": "vanya",
+      "date": "2026-01-12T17:20:39.926Z"
+    },
+    {
+      "id": "1443",
+      "type": "fee",
+      "amount": 102,
+      "status": "success",
+      "date": "2026-01-12T17:20:39.952Z"
+    },
+    {
+      "id": "b0ff",
+      "type": "debit",
+      "amount": 3000,
+      "status": "success",
+      "to": "Bunty",
+      "date": "2026-01-13T03:33:41.285Z"
+    },
+    {
+      "id": "6292",
+      "type": "fee",
+      "amount": 60,
+      "status": "success",
+      "date": "2026-01-13T03:33:41.309Z"
+    },
+    {
+      "id": "0f54",
+      "type": "credit",
+      "amount": 1000,
+      "status": "success",
+      "date": "2026-01-13T03:37:06.864Z"
+    }
+  ]
+}

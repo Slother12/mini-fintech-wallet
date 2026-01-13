@@ -1,24 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import Dashboard from "./components/Dashboard";
+import AddMoney from "./components/AddMoney";
+import TransferMoney from "./components/TransferMoney";
+import Transactions from "./components/Transactions";
+import { Toaster } from "react-hot-toast";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <BrowserRouter>
+      <Toaster />
+
+      {/* App Header with clickable logo */}
+      <header className="app-header">
+        <Link to="/" className="app-logo">
+          Mini FinTech
+        </Link>
       </header>
-    </div>
+
+      <Routes>
+        <Route path="/" element={<Dashboard />} />
+        <Route path="/add" element={<AddMoney />} />
+        <Route path="/transfer" element={<TransferMoney />} />
+        <Route path="/transactions" element={<Transactions />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 
