@@ -1,70 +1,109 @@
-# Getting Started with Create React App
+# Mini FinTech Wallet 💳
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack **wallet application** built using **React** and **JSON Server** that allows users to add money, transfer money, and track transaction history in a professional fintech-style dashboard.
 
-## Available Scripts
+This project simulates how real digital wallets (like Paytm, GPay, Razorpay) work internally.
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🚀 Features
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+✔ Add money to wallet  
+✔ Transfer money to another user  
+✔ Automatic transaction fee  
+✔ Live wallet balance updates  
+✔ Credit, Debit & Fee records  
+✔ Recipient tracking  
+✔ Transaction history (last 10)  
+✔ Delete transactions  
+✔ Status filter (success / failed)  
+✔ Fintech-style dark dashboard UI  
+✔ Animated UI & interactive buttons  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠 Tech Stack
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- **Frontend:** React  
+- **Routing:** React Router  
+- **Backend:** JSON Server  
+- **HTTP Client:** Axios  
+- **Notifications:** React Hot Toast  
+- **Styling:** Custom Dark FinTech CSS  
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 📦 Prerequisites
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+You must have:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Node.js** (v16+ recommended)  
+  Download from: https://nodejs.org  
+- **npm** (comes with Node.js)
 
-### `npm run eject`
+Verify:
+```bash
+node -v
+npm -v
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+⚙️ Installation
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 📦 Clone Repository
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+git clone https://github.com/YOUR_USERNAME/mini-fintech-wallet.git
+cd mini-fintech-wallet
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+## 📦 Install dependencies:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+▶️ How to Run the App
 
-### Code Splitting
+1️⃣ Start Backend (JSON Server)
+npm run server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+2️⃣ Start Frontend (React)
+Open a new terminal and run:
 
-### Analyzing the Bundle Size
+npm start
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+🧪 How to Use :
 
-### Making a Progressive Web App
+1) Open Dashboard
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+2) Click Add Money → Enter amount → Submit
 
-### Advanced Configuration
+3) Click Transfer Money → Enter recipient & amount → Submit
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+4) Fee is auto-deducted
 
-### Deployment
+5) View Transaction History
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+6) Filter / Delete transactions
 
-### `npm run build` fails to minify
+7) Click logo to return to Dashboard
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## 📦  All wallet data is stored in:
+
+db.json
+
+Managed using JSON Server to simulate a real backend.
+
+🎥 Demo Video
+
+A demo video (demo.mp4) is included in this repository showing:
+
+1) Server start
+
+2) Wallet operations
+
+3) Live balance
+
+4) Transaction history
+
+
+👤 Author
+
+Priyansh Borkar
